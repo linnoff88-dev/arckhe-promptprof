@@ -1,79 +1,68 @@
-ï»¿# promptprof
+[![arckhe-promptprof — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promptprof/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# promptprof
 
+Espaço de **pesquisa/experimento com prompts** (imagem, vídeo e direção de arte).
+Não é um app nem repositório git — é uma pasta de trabalho onde cada subprojeto
+explora um fluxo de geração diferente, da intenção ao resultado final.
 
-EspaêÂ§o de **pesquisa/experimento com prompts** (imagem, vêÂ­deo e direêÂ§êÂ£o de arte).
-NêÂ£o êÂ© um app nem repositêÂ³rio git ê¢â¬â êÂ© uma pasta de trabalho onde cada subprojeto
-explora um fluxo de geraêÂ§êÂ£o diferente, da intenêÂ§êÂ£o ao resultado final.
-
-> Natureza: pesquisa / educaêÂ§êÂ£o / testes.
+> Natureza: pesquisa / educação / testes.
 
 ## O que tem aqui
 
-| Pasta | O que êÂ© |
+| Pasta | O que é |
 |---|---|
-| [`kairoboost/`](kairoboost/) | **Base de conhecimento de prompts** ê¢â¬â reconstruêÂ§êÂ£o aberta do "KairoBoost" da [kairogen.ai](https://kairogen.ai). Um motor "diretor de arte" que expande intenêÂ§êÂ£o curta em prompt cARCKHÉtogrêÂ¡fico. |
-| [`hormozi-12/`](hormozi-12/) | **VêÂ­deo 9:16** "13 anos em 47s" ê¢â¬â 12 liêÂ§êÂµes de negêÂ³cios do Hormozi. Pipeline completo: plano ê¢â â direêÂ§êÂ£o ê¢â â imagens ê¢â â render. |
+| [`kairoboost/`](kairoboost/) | **Base de conhecimento de prompts** — reconstrução aberta do "KairoBoost" da [kairogen.ai](https://kairogen.ai). Um motor "diretor de arte" que expande intenção curta em prompt carckhetográfico. |
+| [`hormozi-12/`](hormozi-12/) | **Vídeo 9:16** "13 anos em 47s" — 12 lições de negócios do Hormozi. Pipeline completo: plano → direção → imagens → render. |
 
 ---
 
-## kairoboost/ ê¢â¬â motor de prompts
+## kairoboost/ — motor de prompts
 
 Cola os 3 arquivos como system prompt em qualquer LLM e manda
-`intenêÂ§êÂ£o: X / preset: Y / formato: Z` ê¢â â sai o prompt refinado.
+`intenção: X / preset: Y / formato: Z` → sai o prompt refinado.
 
-- `SYSTEM-PROMPT.md` ê¢â¬â o motor (diretor de arte): estrutura fixa, regras, formato de saêÂ­da.
-- `presets.md` ê¢â¬â 15 presets (CARCKHÉtogrêÂ¡fico, Editorial, Neon noirê¢â¬Â¦) ê¢â â lente/luz/grading/textura/mood.
-- `vocabulario.md` ê¢â¬â dicionêÂ¡rio de lente, luz, color grading, textura + termos por modelo (Sora/VEO/Nano/MJ/Flux).
-- `README.md` ê¢â¬â como usar.
+- `SYSTEM-PROMPT.md` — o motor (diretor de arte): estrutura fixa, regras, formato de saída.
+- `presets.md` — 15 presets (Carckhetográfico, Editorial, Neon noir…) → lente/luz/grading/textura/mood.
+- `vocabulario.md` — dicionário de lente, luz, color grading, textura + termos por modelo (Sora/VEO/Nano/MJ/Flux).
+- `README.md` — como usar.
 
-## hormozi-12/ ê¢â¬â vêÂ­deo das 12 liêÂ§êÂµes
+## hormozi-12/ — vídeo das 12 lições
 
-VêÂ­deo dark premium êÂ¢mbar, 9:16, ~58,7s, narraêÂ§êÂ£o TTS + fundo cARCKHÉtogrêÂ¡fico
-ilustrativo por liêÂ§êÂ£o (blur leve + movimento de cêÂ¢mera dirigido) + CTA ARCKHÉ AI.
+Vídeo dark premium âmbar, 9:16, ~58,7s, narração TTS + fundo carckhetográfico
+ilustrativo por lição (blur leve + movimento de câmera dirigido) + CTA ARCKHÉ AI.
 
-**Documentos de direêÂ§êÂ£o:**
-- `prompts-kairoboost.md` ê¢â¬â KairoBoost aplicado: 14 cenas, conceito ê¢â â metêÂ¡fora visual ê¢â â prompt.
-- `PROMPT-PLANEJAMENTO.md` ê¢â¬â o prompt usado para planejar (system prompt + tarefa + traduêÂ§êÂ£o conceitoê¢â âimagem).
-- `MDD-PACKAGE.md` ê¢â¬â pacote de DireêÂ§êÂ£o DinêÂ¢mica (storyboard 14 painêÂ©is, cêÂ¢mera/aêÂ§êÂ£o/continuidade, faixa do diretor).
-- `plano-edicao.json` + `RESUMO.md` ê¢â¬â plano de ediêÂ§êÂ£o validado (skill video-plan-editor).
+**Documentos de direção:**
+- `prompts-kairoboost.md` — KairoBoost aplicado: 14 cenas, conceito → metáfora visual → prompt.
+- `PROMPT-PLANEJAMENTO.md` — o prompt usado para planejar (system prompt + tarefa + tradução conceito→imagem).
+- `MDD-PACKAGE.md` — pacote de Direção Dinâmica (storyboard 14 painéis, câmera/ação/continuidade, faixa do diretor).
+- `plano-edicao.json` + `RESUMO.md` — plano de edição validado (skill video-plan-editor).
 
 **Projeto de render (`video/`):**
-- `build-index.mjs` ê¢â¬â gerador da composiêÂ§êÂ£o HyperFrames (HTMLê¢â âMP4). Timing = fonte êÂºnica (êÂ¡udio + animaêÂ§êÂ£o batidos).
-- `narration.sh` ê¢â¬â gera as 14 faixas TTS (voz pf_dora).
-- `assets/img/` ê¢â¬â 14 stills geradas no ARCKHÉimg (flux2-klein, 9:16).
-- `assets/audio/` êÂ· `assets/txt/` ê¢â¬â narraêÂ§êÂ£o e roteiros por cena.
-- `renders/` ê¢â¬â MP4s (`hormozi-12-mdd-9x16.mp4` = versêÂ£o final).
+- `build-index.mjs` — gerador da composição HyperFrames (HTML→MP4). Timing = fonte única (áudio + animação batidos).
+- `narration.sh` — gera as 14 faixas TTS (voz pf_dora).
+- `assets/img/` — 14 stills geradas no arckheimg (flux2-klein, 9:16).
+- `assets/audio/` · `assets/txt/` — narração e roteiros por cena.
+- `renders/` — MP4s (`hormozi-12-mdd-9x16.mp4` = versão final).
 
-### Como re-renderizar o vêÂ­deo
+### Como re-renderizar o vídeo
 ```bash
 cd hormozi-12/video
 node build-index.mjs --vertical          # gera index.html (9:16)
 npx hyperframes render --quality high --output renders/saida.mp4
 ```
-Para regenerar a narraêÂ§êÂ£o: `bash narration.sh`. Para regenerar imagens: usar o
-client `~/projetos/mkvideos/pipeline/generate-image-ARCKHÉimg.js` (servidor
-ARCKHÉimg em `localhost:8000`).
+Para regenerar a narração: `bash narration.sh`. Para regenerar imagens: usar o
+client `~/projetos/mkvideos/pipeline/generate-image-arckheimg.js` (servidor
+arckheimg em `localhost:8000`).
 
 ---
 
 ## Stack usada
 - **Texto/prompt:** LLM + base kairoboost.
-- **Imagem:** [ARCKHÉimg](../ARCKHÉimg) (FastAPI local, modelo `flux2-klein`).
-- **VêÂ­deo:** [HyperFrames](https://hyperframes.heygen.com) (HTML/CSS/GSAP ê¢â â MP4) + TTS Kokoro (`pf_dora`) + FFmpeg.
+- **Imagem:** [arckheimg](../arckheimg) (FastAPI local, modelo `flux2-klein`).
+- **Vídeo:** [HyperFrames](https://hyperframes.heygen.com) (HTML/CSS/GSAP → MP4) + TTS Kokoro (`pf_dora`) + FFmpeg.
 - **Skills:** video-explicativo, mestre-direcao-dinamica (MDD), video-plan-editor (VPE).
 
 ## Identidade visual
-Dark premium êÂ¢mbar ê¢â¬â bg `#0D1321`, painel `#1D2D44`, accent `#FFC300`.
-Fontes Sora (têÂ­tulos) êÂ· Inter (corpo) êÂ· JetBrains Mono (mono). CTA: **ARCKHÉ AI**.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Dark premium âmbar — bg `#0D1321`, painel `#1D2D44`, accent `#FFC300`.
+Fontes Sora (títulos) · Inter (corpo) · JetBrains Mono (mono). CTA: **ARCKHÉ AI**.
