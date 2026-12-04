@@ -59,7 +59,7 @@ arckheimg em `localhost:8000`).
 
 ## Stack usada
 - **Texto/prompt:** LLM + base kairoboost.
-- **Imagem:** [arckheimg](../arckheimg) (FastAPI local, modelo `flux2-klein`).
+- **Imagem:** [arckheimg](https://linnoff88-dev.github.io/arckhe-promptprof/) (FastAPI local, modelo `flux2-klein`).
 - **Vídeo:** [HyperFrames](https://hyperframes.heygen.com) (HTML/CSS/GSAP → MP4) + TTS Kokoro (`pf_dora`) + FFmpeg.
 - **Skills:** video-explicativo, mestre-direcao-dinamica (MDD), video-plan-editor (VPE).
 
