@@ -12,7 +12,7 @@ explora um fluxo de geração diferente, da intenção ao resultado final.
 
 | Pasta | O que é |
 |---|---|
-| [`kairoboost/`](kairoboost/) | **Base de conhecimento de prompts** — reconstrução aberta do "KairoBoost" da [kairogen.ai](https://kairogen.ai). Um motor "diretor de arte" que expande intenção curta em prompt carckhetográfico. |
+| [`kairoboost/`](kairoboost/) | **Base de conhecimento de prompts** — reconstrução aberta do "KairoBoost" da [kairogen.ai](https://kairogen.ai). Um motor "diretor de arte" que expande intenção curta em prompt cinematográfico. |
 | [`hormozi-12/`](hormozi-12/) | **Vídeo 9:16** "13 anos em 47s" — 12 lições de negócios do Hormozi. Pipeline completo: plano → direção → imagens → render. |
 
 ---
@@ -23,13 +23,13 @@ Cola os 3 arquivos como system prompt em qualquer LLM e manda
 `intenção: X / preset: Y / formato: Z` → sai o prompt refinado.
 
 - `SYSTEM-PROMPT.md` — o motor (diretor de arte): estrutura fixa, regras, formato de saída.
-- `presets.md` — 15 presets (Carckhetográfico, Editorial, Neon noir…) → lente/luz/grading/textura/mood.
+- `presets.md` — 15 presets (Cinematográfico, Editorial, Neon noir…) → lente/luz/grading/textura/mood.
 - `vocabulario.md` — dicionário de lente, luz, color grading, textura + termos por modelo (Sora/VEO/Nano/MJ/Flux).
 - `README.md` — como usar.
 
 ## hormozi-12/ — vídeo das 12 lições
 
-Vídeo dark premium âmbar, 9:16, ~58,7s, narração TTS + fundo carckhetográfico
+Vídeo dark premium âmbar, 9:16, ~58,7s, narração TTS + fundo cinematográfico
 ilustrativo por lição (blur leve + movimento de câmera dirigido) + CTA ARCKHÉ AI.
 
 **Documentos de direção:**

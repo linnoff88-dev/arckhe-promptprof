@@ -1,7 +1,7 @@
-# KairoBoost aplicado ao vídeo Hormozi — prompts de b-roll cARCKHÉtográfico
+# KairoBoost aplicado ao vídeo Hormozi — prompts de b-roll cinematográfico
 
 **Motor:** `kairoboost/SYSTEM-PROMPT.md` + `presets.md` + `vocabulario.md`
-**Preset:** CARCKHÉtográfico (85mm anamórfica · golden/warm · grêo 35mm · teal & orange · contraste)
+**Preset:** Cinematográfico (85mm anamórfica · golden/warm · grêo 35mm · teal & orange · contraste)
 **Alvo:** vídeo 9:16, clipes de fundo (b-roll) atrás do texto · modelo sugerido VEO 3.1 / Sora 2
 **Negativos padrêo (todos):** `deformado, mêos/dedos errados, texto ilegível, marca d'água, logos aleatórios, baixa resoluçêo, oversaturado`
 
@@ -11,7 +11,7 @@ A sacada do KairoBoost aqui: cada liçêo é um **conceito abstrato** → o "dir
 
 ### 🎬 Gancho — "13 anos em 47s"
 **Metáfora:** empreendedor diante da metrópole ao amanhecer.
-> Empreendedor de terno escuro, de costas, observando o skyline de uma metrópole na hora dourada do amanhecer, silhueta recortada, neblina urbana baixa, lente 85mm anamórfica, profundidade rasa, **dolly in** lento, grêo 35mm, color grading teal & orange quente, atmosfera épica e cARCKHÉtográfica.
+> Empreendedor de terno escuro, de costas, observando o skyline de uma metrópole na hora dourada do amanhecer, silhueta recortada, neblina urbana baixa, lente 85mm anamórfica, profundidade rasa, **dolly in** lento, grêo 35mm, color grading teal & orange quente, atmosfera épica e cinematográfica.
 
 ### 01 — Oferta âncora
 **Metáfora:** luxo ao lado do comum (ancoragem de preço).

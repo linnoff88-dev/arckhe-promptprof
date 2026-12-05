@@ -30,13 +30,13 @@ Regras:
 ## 2. Prompt de tarefa (o que pedi ao motor)
 
 ```
-PRESET: CARCKHÉtográfico (85mm anamórfica · golden/warm · grêo 35mm · teal&orange)
+PRESET: Cinematográfico (85mm anamórfica · golden/warm · grêo 35mm · teal&orange)
 FORMATO: vídeo/still 9:16, fundo (b-roll) atrás de texto.
 
 Para CADA cena do vídeo Hormozi (gancho + 12 lições + CTA):
 1. O conceito é ABSTRATO (ex.: "oferta âncora"). Traduza em UMA metáfora
    visual concreta e filmável.
-2. Escreva o prompt cARCKHÉtográfico aplicando o preset.
+2. Escreva o prompt cinematográfico aplicando o preset.
 3. Mantenha coerência de "filme" entre todas as cenas (mesma paleta/grêo).
 ```
 
@@ -67,19 +67,19 @@ Modelo: `flux2-klein` · 9:16 high (1024×1536) · 4 steps. Rodados via
 `mkvideos/pipeline/generate-image-ARCKHÉimg.js`.
 
 **s1 — Gancho**
-> CARCKHÉtic photograph of a businessman in a dark suit seen from behind, standing on a rooftop overlooking a vast city skyline at golden sunrise, low urban haze, silhouette rim-lit by warm light, 85mm anamorphic lens, shallow depth of field, film grain, teal and orange color grading, epic moody atmosphere
+> Cinematic photograph of a businessman in a dark suit seen from behind, standing on a rooftop overlooking a vast city skyline at golden sunrise, low urban haze, silhouette rim-lit by warm light, 85mm anamorphic lens, shallow depth of field, film grain, teal and orange color grading, epic moody atmosphere
 
 **s2 — Oferta âncora**
-> CARCKHÉtic close-up product photograph of a luxury golden wristwatch resting on black velvet, dramatic warm rim lighting, soft reflections, macro 100mm lens, shallow depth of field, film grain, warm high-contrast color grading, premium desirable mood, dark background
+> Cinematic close-up product photograph of a luxury golden wristwatch resting on black velvet, dramatic warm rim lighting, soft reflections, macro 100mm lens, shallow depth of field, film grain, warm high-contrast color grading, premium desirable mood, dark background
 
 **s10 — 10× no que funciona**
-> CARCKHÉtic photograph of a single golden flame multiplying into many aligned identical flames on a deep black background, intense warm glowing light, floating embers, macro lens, shallow depth of field, film grain, saturated warm color grading, powerful mood
+> Cinematic photograph of a single golden flame multiplying into many aligned identical flames on a deep black background, intense warm glowing light, floating embers, macro lens, shallow depth of field, film grain, saturated warm color grading, powerful mood
 
 **s12 — Enfrente o difícil**
-> CARCKHÉtic photograph of a lone mountain climber silhouette scaling a steep rock cliff at golden hour, dramatic backlight, mist below, 35mm lens, film grain, warm high-contrast color grading, mood of struggle and triumph
+> Cinematic photograph of a lone mountain climber silhouette scaling a steep rock cliff at golden hour, dramatic backlight, mist below, 35mm lens, film grain, warm high-contrast color grading, mood of struggle and triumph
 
 **s14 — CTA ARCKHÉ AI**
-> CARCKHÉtic abstract background of floating golden particles and soft amber glow over a dark premium textured backdrop, bokeh, large empty negative space in the center, film grain, elegant warm color grading, luxury brand mood
+> Cinematic abstract background of floating golden particles and soft amber glow over a dark premium textured backdrop, bokeh, large empty negative space in the center, film grain, elegant warm color grading, luxury brand mood
 
 > Conjunto completo das 14 cenas (incl. as nêo-geradas): `prompts-kairoboost.md`.
 

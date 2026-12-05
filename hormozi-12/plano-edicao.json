@@ -28,7 +28,7 @@
     "transitions": ["cut", "zoom"],
     "music": { "energy": 0.9 },
     "captions": { "enabled": true, "style": "karaoke", "position": "lower" },
-    "color": { "look": "cARCKHÉtic" }
+    "color": { "look": "cinematic" }
   },
   "output": {
     "aspect": "9:16",
@@ -36,7 +36,7 @@
     "platform": "instagram_reels"
   },
   "timeline": [
-    { "id": "s1", "role": "hook", "camera": "push-in lento 85mm", "archetype": "cARCKHÉtic-hero", "motion": ["push-in"], "render_kind": "generated_still",
+    { "id": "s1", "role": "hook", "camera": "push-in lento 85mm", "archetype": "cinematic-hero", "motion": ["push-in"], "render_kind": "generated_still",
       "content": { "headline": "13 anos em 47s", "narration": "Treze anos de negócios resumidos em quarenta e sete segundos. Bora." },
       "captions": [ { "t_in": 0.0, "t_out": 4.6, "text": "13 anos em 47s" } ],
       "gen_prompt": "businessman in dark suit from behind on a rooftop overlooking a city skyline at golden sunrise, warm haze, 85mm anamorphic, film grain, teal and orange grading" },
