@@ -46,7 +46,7 @@ const LESSONS = [
   { n: "12", title: "Lembrar &gt; ensinar", sub: "Revise toda semana até virar hábito." },
 ];
 
-// Fundo cARCKHÉtográfico ilustrativo em TODAS as cenas (still ARCKHÉimg + blur + overlay + Ken Burns)
+// Fundo cinematográfico ilustrativo em TODAS as cenas (still ARCKHÉimg + blur + overlay + Ken Burns)
 const BG = {}; S.forEach((s) => { BG[s.i] = true; });
 const isLesson = (i) => i !== 1 && i !== S.length;
 
@@ -132,7 +132,7 @@ function anim(i, t) {
   P(`tl.fromTo("#scene-inner-${i}",{opacity:0},{opacity:1,duration:${FADE},ease:"power2.out"},${t});`);
   P(`tl.to("#scene-inner-${i}",{opacity:0,duration:${FADE},ease:"power2.in"},${round(S[i - 1].end - FADE)});`);
   P(`tl.set("#scene-inner-${i}",{opacity:0},${round(S[i - 1].end)});`);
-  // fundo cARCKHÉtográfico: fade junto + Ken Burns lento
+  // fundo cinematográfico: fade junto + Ken Burns lento
   if (BG[i]) {
     P(`tl.fromTo("#s${i}-bg",{opacity:0},{opacity:1,duration:${FADE},ease:"power2.out"},${t});`);
     P(`tl.to("#s${i}-bg",{opacity:0,duration:${FADE},ease:"power2.in"},${round(S[i - 1].end - FADE)});`);
@@ -231,7 +231,7 @@ const html = `<!doctype html>
       .scene-inner{position:relative;z-index:2;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center}
       .accent{color:var(--accent)}.accent2{color:var(--accent2)}.dim{color:var(--muted)}
 
-      /* ---- fundo cARCKHÉtográfico ilustrativo (todas as cenas) ---- */
+      /* ---- fundo cinematográfico ilustrativo (todas as cenas) ---- */
       .scene-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
       .scene-bgimg{position:absolute;inset:-7%;width:114%;height:114%;object-fit:cover;
         filter:blur(5px) saturate(1.06) brightness(.92);will-change:transform}
